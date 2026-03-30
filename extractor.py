@@ -6,6 +6,8 @@ import os
 import sys
 import argparse
 
+import utils.transport
+import utils.session
 # Configuración de conexión
 DB_CONFIG = {
 'server': '192.168.1.41,1433',
@@ -21,7 +23,7 @@ DB_CONFIG = {
 'sleep_max': 7
 }
 CHECKPOINT_FILE = 'checkpoint_sunat.json'
-OUTPUT_FILE = 'output_sunat_5.txt'
+OUTPUT_FILE = 'output_sunat_7.txt'
 
 
 
